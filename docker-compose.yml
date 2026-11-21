@@ -31,3 +31,8 @@ services:
     build: ./.docker/php/8.5/cli
     container_name: php-enum-helper-85
     <<: *defaults
+
+  php8.6-cli:
+    build: ./.docker/php/8.6/cli
+    container_name: php-enum-helper-86
+    <<: *defaults
